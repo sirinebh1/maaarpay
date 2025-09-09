@@ -1,0 +1,51 @@
+name: maaar_app
+description: "A new Flutter project."
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.7.2
+  cupertino_icons: ^1.0.8
+  camera: 0.10.5+9
+  path_provider: 2.0.15
+  flutter_plugin_android_lifecycle: ^2.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    -  assets/images/google.png
+    -  assets/images/logo.png
+    -  assets/images/map.png
+    -  assets/images/id_icon.png
+    -  assets/images/selfie_icon.png
+    -  assets/images/passport.jpg
+    -  assets/images/driver.jpg
+    -  assets/images/nationalid.png
+    -  assets/images/background.jpg
+    -  assets/images/checkicon.png
+  fonts:
+    - family: Raleway
+      fonts:
+        - asset: assets/fonts/Raleway-Regular.ttf
+    - family: CaviarDreams
+      fonts:
+        - asset: assets/fonts/CaviarDreams.ttf
+
+
+
+
+

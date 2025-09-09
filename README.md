@@ -1,16 +1,16 @@
-Maaarpay est une application mobile développée avec Flutter qui permet aux utilisateurs de gérer un portefeuille numérique. Elle permet d’enregistrer des cartes de paiement, de visualiser le solde disponible, de consulter l’historique des transactions et de réaliser des paiements rapidement et en toute sécurité.
+# maaar_app
 
-**Fonctionnalités:
+A new Flutter project.
 
--- Authentification sécurisée (PIN, biométrie)
+## Getting Started
 
--- Enregistrement et gestion de cartes bancaires
+This project is a starting point for a Flutter application.
 
--- Consultation du solde en temps réel
+A few resources to get you started if this is your first Flutter project:
 
--- Historique des paiements
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
--- Paiement en un clic avec QR code ou NFC (optionnel)
-
--- Interface utilisateur moderne et responsive
-
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
